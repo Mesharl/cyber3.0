@@ -1,0 +1,42 @@
+.dashboard-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 32px; gap: 16px; }
+.dashboard-greeting { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; }
+
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.dash-stat {
+  background: var(--black-2);
+  border: 1px solid var(--black-5);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  text-align: center;
+}
+.dash-stat-value { font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--red-light); }
+.dash-stat-label { font-size: 0.8rem; color: var(--gray); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 6px; }
+
+.dashboard-grid { display: grid; grid-template-columns: 1fr 380px; gap: 32px; align-items: start; }
+
+.dash-section-title { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; margin-bottom: 16px; }
+
+.dash-courses { display: flex; flex-direction: column; gap: 16px; }
+
+.dash-course-card { display: flex; flex-direction: column; gap: 14px; }
+.dash-course-title { font-family: var(--font-display); font-size: 0.95rem; font-weight: 600; line-height: 1.4; }
+
+.dash-progress-row { display: flex; flex-direction: column; gap: 6px; }
+.dash-progress-label { font-size: 0.78rem; color: var(--gray); font-family: var(--font-mono); }
+
+.dash-cert-card { display: flex; flex-direction: column; margin-bottom: 12px; }
+.dash-cert-title { font-family: var(--font-display); font-size: 0.95rem; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .dashboard-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .dash-stats { grid-template-columns: 1fr 1fr; }
+  .dashboard-header { flex-direction: column; }
+}

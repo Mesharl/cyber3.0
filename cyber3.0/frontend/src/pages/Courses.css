@@ -1,0 +1,24 @@
+.courses-page-header { max-width: 640px; margin-bottom: 48px; }
+.courses-page-desc { color: var(--gray); font-size: 1rem; line-height: 1.8; margin-top: 16px; }
+.courses-loading { display: flex; justify-content: center; padding: 80px 0; }
+
+.courses-list { display: flex; flex-direction: column; gap: 24px; }
+
+.course-list-item {
+  background: var(--black-2);
+  border: 1px solid var(--black-5);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: border-color var(--transition), transform var(--transition);
+}
+.course-list-item:hover { border-color: var(--red-dark); transform: translateY(-1px); }
+
+.course-list-title { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; margin-bottom: 12px; }
+.course-list-desc { color: var(--gray); font-size: 0.95rem; line-height: 1.7; margin-bottom: 24px; }
+.course-list-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.course-meta-item { font-size: 0.85rem; color: var(--gray); }
+
+@media (max-width: 600px) {
+  .course-list-footer { flex-direction: column; align-items: flex-start; }
+  .course-list-footer .btn { width: 100%; justify-content: center; }
+}

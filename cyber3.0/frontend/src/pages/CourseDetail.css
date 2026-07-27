@@ -1,0 +1,72 @@
+.page-loading { display: flex; justify-content: center; align-items: center; min-height: 60vh; }
+
+.course-hero {
+  background: var(--black-2);
+  border-bottom: 1px solid var(--black-5);
+  padding: 56px 0;
+}
+
+.course-hero .container {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 48px;
+  align-items: start;
+}
+
+.course-detail-title { font-family: var(--font-display); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; line-height: 1.2; margin-bottom: 16px; }
+.course-detail-desc { color: var(--gray-light); font-size: 1rem; line-height: 1.8; margin-bottom: 16px; }
+.course-detail-meta { font-size: 0.9rem; }
+
+.course-enroll-card {
+  background: var(--black);
+  border: 1px solid var(--black-5);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  position: sticky;
+  top: 88px;
+}
+
+.enroll-price { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--green-light); margin-bottom: 20px; }
+.enrolled-state { text-align: center; }
+
+.course-section-heading { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; margin-bottom: 24px; }
+.course-about { margin-bottom: 32px; }
+
+.modules-list { display: flex; flex-direction: column; gap: 16px; }
+
+.module-block {
+  background: var(--black-2);
+  border: 1px solid var(--black-5);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.module-header { padding: 24px 24px 0; }
+.module-num { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; display: block; margin-bottom: 8px; }
+.module-title { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; margin-bottom: 8px; }
+.module-desc { font-size: 0.88rem; color: var(--gray); line-height: 1.6; margin-bottom: 16px; }
+
+.lessons-list { padding: 0 0 8px; }
+
+.lesson-row {
+  display: grid;
+  grid-template-columns: 28px 1fr auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 24px;
+  border-top: 1px solid var(--black-4);
+  transition: background var(--transition);
+}
+.lesson-row:hover { background: var(--black-3); }
+.lesson-num { font-size: 0.75rem; }
+.lesson-title { font-size: 0.9rem; }
+.lesson-duration { font-size: 0.75rem; }
+
+@media (max-width: 900px) {
+  .course-hero .container { grid-template-columns: 1fr; }
+  .course-enroll-card { position: static; }
+}
+@media (max-width: 600px) {
+  .lesson-row { grid-template-columns: 24px 1fr; gap: 8px; }
+  .lesson-duration, .lesson-row .btn { display: none; }
+}
